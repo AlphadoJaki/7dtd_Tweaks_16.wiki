@@ -1,4 +1,4 @@
-# 初期アイテムパック
+# [初期アイテムパック](https://github.com/AlphadoJaki/7dtd_Tweaks/tree/Starting_Gear_Pack)
 
 ## 元作者様
 [Valmar](https://7daystodie.com/forums/showthread.php?31157)
