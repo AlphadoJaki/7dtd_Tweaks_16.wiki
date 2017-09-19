@@ -1,4 +1,4 @@
-# シンク・トイレで水汲み
+# [シンク・トイレで水汲み](https://github.com/AlphadoJaki/7dtd_Tweaks/tree/Working_Sink_Toilet_%26more)
 
 ## 元作者様
 無し(Alpha12まであった機能＋α)
